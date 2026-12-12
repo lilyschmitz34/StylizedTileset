@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+            <title></title>
+
+        <!--custom stylesheet-->
+        <link rel="stylesheet" href="css/style.css">
+        <!--external stylesheets-->
+        <link rel="stylesheet" href="lib/scrollmap.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet"> 
+
+    </head>
+
+    <body>
+        <div class="content">
+             <!--title block, background image is title image-->
+            <div class="row" style="background-image:url(assets/zoomed-out.png); background-size:contain;">
+                <div class="center title">
+                    <!--title text-->
+                    <h1>The Great Outdoors: A Map</h1>
+                    <!--subtitle or author-->
+                    <p class="author">Lily Schmitz</p>
+                </div>
+            </div>
+            <!--text content block-->
+            <div class="row">
+                <div class="center">
+                    <p>This map was inspired by the vintage National Park style.</p>
+                </div>
+            </div>
+            <!--side by side text and image-->
+            <div class="row">
+                <div class="left">
+                    <img class="fit" src="assets/inspo.png">
+                </div>
+                <div class="right">
+                    <p class="vert-center">The map draws inspiration primarily from early National Park Service postcards and posters circa the 1940s-60s. It mimics the muted, earthy color schemes and combination of blocky title lettering and formal serif fonts for map labels.</p>
+                </div>
+            </div>
+
+            <!--background images with text scrolling over them (sidecar)-->
+            <div class="scroll-container">    
+                <!--background images-->
+                <div class="background-item">
+                    <img src="assets/Madison.png" data-slide="1" class="fill">
+                    <img src="assets/Glacier.png" data-slide="2" class="fill hidden">
+                    <img src="assets/Mountains-outside-denver.png" data-slide="3" class="fill hidden">
+                    <img src="assets/Denver-rotated.png" data-slide="4" class="fill hidden">
+                </div>
+                <!--foreground text blocks-->
+                <div class="foreground-item">
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">In non-national park areas, like Madison, WI, the map relies primarily on the earthy color scheme and formal serif fonts to keep up the style.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">Within national park areas, like Glacier National Park pictured here, there are markers for important park features and labels. The land itself is a dusty rose color, standing out against muted greens to highlight the park among others as a point of interest.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">Observe the texturized, visible terrain in mountainous locations like these mountains outside Aspen, CO.</p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="center background-transparent rounded">
+                            <p class="no-margin">When the map is rotated just slightly, observe the 3D terrain element that emphasizes the mountains many parks are known for.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="center-wide">
+                    <!-- Slideshow container -->
+                    <div class="slideshow-container">
+                        <!--slideshow content goes here-->
+                        <div class="slide">
+                            <img src="assets/zoomed-out.png">
+                            <p class="caption">A zoomed-out view of the United States. Observe the inclusion of roads, mimicking the navigational element of vintage map brochures.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/Yellowstone-zoomed-out.png">
+                            <p class="caption">A mid-scale view centered on Yellowstone National Park. Notice the many parks and natural areas labeled on the map.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/Yellowstone.png">
+                            <p class="caption">A large-scale view of the Yellowstone region. At this zoom level, the park label is still the primary draw of the area, its yellow label standing out among muted browns.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/Yellowstone-zoomed-in.png">
+                            <p class="caption">Finally, the Yellowstone geysers. Zooming farther in, observe the various National Park features and elements on the map, appearing much like the tourist brochure map one would receive upon entry to the park. While all zoom layers are crucial, this park-specific level is the most important, successfully mimicking vintage handheld National Park Service maps. Lets observe a few more.</p>
+                             </div>
+                        <div class="slide">
+                            <img src="assets/Grand-Canyon.png">
+                            <p class="caption">Grand Canyon Village, Grand Canyon National Park, Arizona.</p>
+                             </div>
+                        <div class="slide">
+                            <img src="assets/Grand-Teton.png">
+                            <p class="caption">Colter Bay Campground, Grand Teton National Park, Wyoming.</p>
+                             </div>
+                        <div class="slide">
+                            <img src="assets/Devils-Lake.png">
+                            <p class="caption">A non-national park example a little closer to home: Devil's Lake State Park, Wisconsin.</p>
+                        </div>
+                        <!-- Next and previous buttons -->
+                        <a class="prev">&#10094;</a>
+                        <a class="next">&#10095;</a>
+
+                        <!-- The dots/circles -->
+                        <div class="slideshow-dots">
+                            <span class="dot" id="1"></span>
+                            <span class="dot" id="2"></span>
+                            <span class="dot" id="3"></span>
+                            <span class="dot" id="4"></span>
+                            <span class="dot" id="5"></span>
+                            <span class="dot" id="6"></span>
+                            <span class="dot" id="7"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="center-wide">
+                    <iframe class="fit" src="https://api.mapbox.com/styles/v1/lrschmitz3/cmwjsxz6d022p01s4ddj15y1m.html?title=view&access_token=pk.eyJ1IjoibHJzY2htaXR6MyIsImEiOiJjbXc0YWV4aGEwMTVsMzFwejN0eGVsNTlmIn0.0FkGA2Ue2v_FoWQSYkOiBA&zoomwheel=true&fresh=true#0/0/0"></iframe>
+                </div>
+            </div>
+
+            <!--credits-->
+            <div class="row no-margin">
+                <div class="center">
+                    <div class="credits">
+                        <p><b>Credits:</b></p>
+                        <p>Map created with Mapbox Studio</p>
+                        <p>Data from openstreetmap</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!--external scripts-->
+        <script type="text/javascript" src="lib/scrollmap.js"></script>
+    </body>
+</html>
